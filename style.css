@@ -1,0 +1,230 @@
+body {
+    margin: 0;
+    font-family: 'Tahoma', sans-serif;
+    color: #fff;
+    background: #000;
+    overflow-x: hidden;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #00d4ff;
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.7);
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,212,255,0.3);
+}
+
+h2 {
+    color: #00d4ff;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    background: #00d4ff;
+    color: #000;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00aacc;
+}
+
+.confirmation {
+    margin-top: 15px;
+    color: #00ff99;
+}
+
+.scientists {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.scientist {
+    flex: 1;
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+/* خلفية نجمية */
+
+#starfield {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+.research-content {
+  max-height: 300px;   /* يمنع الأيقونة من التضخم */
+  overflow-y: auto;    /* Scroll داخلي */
+  padding-right: 8px;
+}
+
+.research-content h4 {
+  margin-top: 15px;
+  color: #7de3ff;
+}
+
+.author {
+  font-size: 13px;
+  color: #ccc;
+}
+
+body{
+    margin:0;
+    font-family:Tahoma;
+    color:#fff;
+    background:#000;
+    overflow-x:hidden;
+}
+
+/* ===== BACKGROUND ===== */
+#starfield{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+}
+
+/* ===== NAV ===== */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,.85);
+    padding:10px;
+    display:flex;
+    justify-content:space-around;
+    z-index:10;
+}
+nav a{
+    color:#00d4ff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ===== HEADER ===== */
+header{
+    text-align:center;
+    padding:120px 20px 60px;
+}
+header h1{color:#00d4ff}
+
+/* ===== CARDS ===== */
+.card{
+    background:rgba(0,0,0,.7);
+    margin:30px auto;
+    padding:25px;
+    width:85%;
+    border-radius:15px;
+}
+h2{color:#00d4ff}
+
+/* ===== FORM ===== */
+input, button{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:none;
+}
+button{
+    background:#00d4ff;
+    cursor:pointer;
+    font-weight:bold;
+}
+.confirmation{
+    color:#00ff99;
+    margin-top:10px;
+}
+
+/* ===== RESEARCH ===== */
+details{margin:10px 0}
+
+/* ===== GALLERY ===== */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ===== TELESCOPES ===== */
+.telescopes{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+.telescope{
+    background:rgba(255,255,255,.08);
+    width:260px;
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+}
+.telescope img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.price{
+    color:#00ff99;
+    font-weight:bold;
+}
+
+/* ===== CART ===== */
+#cartTable, #invoiceTable{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+#cartTable th, #cartTable td,
+#invoiceTable th, #invoiceTable td{
+    border:1px solid #555;
+    padding:10px;
+    text-align:center;
+}
+#totalPrice, #invoiceTotal{
+    margin-top:10px;
+    color:#00ff99;
+    font-size:18px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}

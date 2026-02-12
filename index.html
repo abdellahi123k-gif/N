@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>MIAGE&DAII | Institut de Recherche Astronomique</title>
+    <link rel="stylesheet" href="style.css ">
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<header>
+    <h1>Bienvenue à l’Institut MIAGE&DAII</h1>
+    <p>Nous accueillons tous les chercheurs et passionnés d’astronomie du monde entier</p>
+</header>
+
+<section class="card">
+    <h2>Présentation de l’institut</h2>
+    <p>
+        L’institut <strong>MIAGE&DAII</strong> est une institution scientifique qui vise à découvrir
+        et analyser les phénomènes cosmiques à travers son équipe spécialisée et des chercheurs
+        intéressés par l’astronomie provenant de différents pays du monde.
+        Nous sommes heureux de recevoir vos recherches scientifiques contribuant à la compréhension
+        des questions complexes en astronomie.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Objectifs de l’institut</h2>
+    <ul>
+        <li>Ouvrir un espace aux chercheurs du monde entier pour discuter de leurs travaux avec des scientifiques spécialisés.</li>
+        <li>Aider les chercheurs à comprendre et à découvrir de nouveaux phénomènes astronomiques.</li>
+        <li>Créer des opportunités de distinction, de visibilité et d’emploi pour les chercheurs talentueux.</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Soumission d’une recherche scientifique</h2>
+    <form id="researchForm">
+        <input type="text" id="country" placeholder="Pays du chercheur" required>
+        <input type="text" id="fullname" placeholder="Nom complet" required>
+        <input type="tel" id="phone" placeholder="Numéro de téléphone" required>
+        <input type="text" id="title" placeholder="Titre de la recherche" required>
+        <input type="file" id="file" required>
+        <button type="submit">Envoyer la recherche</button>
+    </form>
+
+    <div id="confirmation" class="confirmation"></div>
+</section>
+
+
+
+<div class="card">
+        <h2>📑 Recherches scientifiques</h2>
+
+        <p><strong>Étude spectrale de la comète 3i/ATLAS</strong><br>
+        Analyse de la composition chimique du noyau et de la queue.<br>
+        <em>Auteur : ABDELLAHI</em></p>
+
+        <p><strong>Évolution de la luminosité de la comète</strong><br>
+        Observation sur plusieurs mois à l’aide de télescopes terrestres.<br>
+        <em>Auteur : NEJMA</em></p>
+
+        <p><strong>Comparaison d’images multi-télescopes</strong><br>
+        Étude comparative entre données Hubble et James Webb.<br>
+        <em>Auteur : NAKOU</em></p>
+    </div>
+    <div class="card research-card">
+  <h2>📑 Recherches scientifiques – Comète 3i/ATLAS</h2>
+
+  <!-- ================= ABDELLAHI ================= -->
+  <details>
+    <summary>
+      Analyse spectrale de la comète 3i/ATLAS
+      <span class="author">— ABDELLAHI</span>
+    </summary>
+
+    <div class="research-content">
+      <h4>Résumé</h4>
+      <p>
+        Cette recherche porte sur l’analyse spectrale détaillée de la comète
+        3i/ATLAS observée durant sa phase d’approche du Soleil. L’objectif est
+        d’identifier la composition chimique du noyau et de la chevelure afin
+        de mieux comprendre l’origine et l’évolution de cette comète.
+      </p>
+
+      <h4>Introduction</h4>
+      <p>
+        Les comètes sont considérées comme des vestiges primitifs du système
+        solaire. L’étude spectrale permet d’identifier les molécules présentes
+        dans la comète et d’en déduire son environnement de formation.
+      </p>
+
+      <h4>Méthodologie</h4>
+      <p>
+        Les données ont été collectées à l’aide du télescope spatial Hubble
+        (spectre visible) et du télescope James Webb (infrarouge). Les spectres
+        obtenus ont été comparés à des signatures moléculaires connues.
+      </p>
+
+      <h4>Résultats</h4>
+      <p>
+        Les analyses révèlent la présence de vapeur d’eau (H₂O), de dioxyde de
+        carbone (CO₂), de cyanogène (CN) et de traces de méthanol. Ces résultats
+        indiquent une forte activité de sublimation.
+      </p>
+
+      <h4>Conclusion</h4>
+      <p>
+        La composition chimique observée suggère que la comète 3i/ATLAS est
+        issue du nuage de Oort et conserve des matériaux très anciens, datant
+        de la formation initiale du système solaire.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= NEJMA ================= -->
+  <details>
+    <summary>
+      Étude de l’évolution de la luminosité de la comète
+      <span class="author">— NEJMA</span>
+    </summary>
+
+    <div class="research-content">
+      <h4>Résumé</h4>
+      <p>
+        Cette étude analyse les variations de luminosité de la comète 3i/ATLAS
+        sur une période de plusieurs mois afin d’évaluer l’activité du noyau
+        cométaire.
+      </p>
+
+      <h4>Introduction</h4>
+      <p>
+        La luminosité d’une comète est directement liée à l’activité de
+        dégazage provoquée par le rayonnement solaire. Son suivi permet de
+        comprendre la dynamique interne du noyau.
+      </p>
+
+      <h4>Méthodologie</h4>
+      <p>
+        Des observations photométriques ont été réalisées à partir de réseaux
+        de télescopes terrestres automatisés. Les données ont été corrigées des
+        effets atmosphériques.
+      </p>
+
+      <h4>Résultats</h4>
+      <p>
+        Une augmentation progressive de la luminosité a été observée, avec des
+        pics soudains indiquant des éruptions de matière volatile.
+      </p>
+
+      <h4>Conclusion</h4>
+      <p>
+        Les variations observées suggèrent une structure interne hétérogène du
+        noyau, contenant des poches de glace instables.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= NAKOU ================= -->
+  <details>
+    <summary>
+      Analyse comparative des images multi-télescopes
+      <span class="author">— NAKOU</span>
+    </summary>
+
+    <div class="research-content">
+      <h4>Résumé</h4>
+      <p>
+        Cette recherche compare les images de la comète 3i/ATLAS obtenues par
+        différents télescopes afin d’étudier la structure de la queue et de la
+        chevelure.
+      </p>
+
+      <h4>Introduction</h4>
+      <p>
+        Chaque télescope offre une vision différente de la comète selon la
+        longueur d’onde observée. La comparaison multi-sources est donc
+        essentielle.
+      </p>
+
+      <h4>Méthodologie</h4>
+      <p>
+        Les images issues du télescope Hubble, du James Webb et du VLT ont été
+        alignées, calibrées et analysées à l’aide d’algorithmes de traitement
+        d’images.
+      </p>
+
+      <h4>Résultats</h4>
+      <p>
+        L’étude révèle des jets de matière, une asymétrie de la chevelure et
+        une structure complexe de la queue ionique.
+      </p>
+
+      <h4>Conclusion</h4>
+      <p>
+        La combinaison de données multi-télescopes permet une compréhension
+        approfondie de la dynamique physique de la comète 3i/ATLAS.
+      </p>
+    </div>
+  </details>
+ <a href="/projet_pi_partie2/comet-3i-atlas.html"><h2 class="card research-card">IMAGES DE 3I/ATLAS</h2></a>>IMAGES DE 3I/ATLAS</h2></a>
+ <a href="/pagetelescope/telescope.html"><h1 class="card research-card">partie consernant telescope</h1></a>
+</div>
+
+    <h2>Contactez-nous</h2>
+    <p>📞 Téléphone de l’institut : <strong>41039101</strong></p>
+    <p>💬 WhatsApp : <strong>41039101</strong></p>
+</section>
+<footer>
+    © 2026 MIAGE&DAII – Tous droits réservés
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
